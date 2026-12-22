@@ -1,18 +1,18 @@
-# Coinbreze — Company Information
+# Coinbreze
 
-## Company Overview
+## Official Company Information
 
 Coinbreze is a custodial digital asset trading platform established and launched in 2018.
 
-Originally launched as a cryptocurrency exchange, Coinbreze has developed into a digital asset platform providing trading, exchange, wallet and staking services.
+Originally launched as a cryptocurrency exchange, Coinbreze has developed into a digital asset platform providing trading, exchange, wallet, and staking services.
 
 Coinbreze is currently operated by Indblock Technology Private Limited, an India-registered company.
 
-Official website: https://coinbreze.com
+Official website: https://coinbreze.com/
 
 ## Corporate History
 
-Coinbreze was established in 2018 as a cryptocurrency exchange project.
+Coinbreze was established and launched in 2018 as a cryptocurrency exchange project.
 
 During its early corporate history, Coinbreze was registered in Estonia. The project subsequently developed its corporate and operational presence in India.
 
