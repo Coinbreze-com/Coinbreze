@@ -2,70 +2,102 @@
 
 ## 1. Purpose
 
-This document lists the sources used to describe Coinbreze, its corporate history, platform services and identity verification policies.
+This document identifies the sources used to describe Coinbreze, its establishment, corporate history, current operating company, platform services, and identity verification policies.
 
-The repository combines official Coinbreze information, historical company materials and publicly available third-party references.
+It provides a reference register for official company information, historical publications, and third-party records.
 
-## 2. Official Company Source
+Each source is identified according to its publisher and the information it supports.
 
-| Subject | Source |
-|---|---|
-| Current platform | https://coinbreze.com |
-| Current platform services | Official Coinbreze website |
-| Current operating company | Indblock Technology Private Limited |
-| Current verification procedures | Official Coinbreze platform |
+## 2. Official Coinbreze Sources
 
-## 3. Historical Company Information
+### Official Website
 
-| Subject | Historical information |
-|---|---|
-| Project establishment | 2018 |
-| Project launch | 2018 |
-| Early corporate registration | Estonia |
-| Subsequent corporate and operational development | India |
-| Current operating company | Indblock Technology Private Limited |
+Source: https://coinbreze.com/
 
-Historical Coinbreze materials are used to document the project's early development and operating policies.
+Publisher: Coinbreze
 
-Archived copies of historical company pages and other original publications should be preserved alongside this repository whenever available.
+Subject:
+- Current platform information
+- Digital asset trading services
+- Instant cryptocurrency swaps
+- Digital asset wallet services
+- Staking
+- Current platform procedures
 
-## 4. Public Third-Party References
+The official website is the primary reference for current platform information and services.
 
-### Crypto APIs
+### Coinbreze Company Documentation
 
-Publication: "Ultimate map of the Indian Blockchain and Crypto Ecosystem"
+Source: https://github.com/Coinbreze-com/Coinbreze
+
+Publisher: Coinbreze
+
+Subject:
+- Project establishment and launch in 2018
+- Corporate history
+- Historical registration in Estonia
+- Subsequent development in India
+- Historical identity verification policy
+- Current operating company
+
+This repository maintains the structured company information and historical documentation of Coinbreze.
+
+## 3. Historical Third-Party Publications
+
+### Crypto APIs — Indian Blockchain and Crypto Ecosystem
+
+Publication: Ultimate map of the Indian Blockchain and Crypto Ecosystem
 
 Publisher: Crypto APIs
 
 Publication date: 15 June 2020
 
-Subject: Coinbreze's historical presence in the cryptocurrency exchange ecosystem and its Estonia registration.
+Original URL:
 
-The publication is a third-party reference to Coinbreze's historical corporate background.
+https://medium.com/cryptoapis/ultimate-map-of-the-indian-blockchain-and-crypto-ecosystem-by-crypto-apis-ece284b94d3e
 
-It lists 2019 as a founding year. Coinbreze's project establishment and launch year is 2018.
+Subject:
+- Historical presence of Coinbreze in the cryptocurrency exchange ecosystem
+- Coinbreze's registration in Estonia
+- Historical description of the project
 
-### Shrewdies / Ecency
+The publication identifies Coinbreze as a cryptocurrency exchange and states that it was registered in Estonia.
 
-Publication: "Coinbreze Registration Process Explained in Detail"
+The article lists 2019 as the founding year. This date differs from Coinbreze's official project establishment and launch year of 2018.
+
+The publication is an independent third-party reference and does not replace Coinbreze's own company history.
+
+### Shrewdies — Coinbreze Registration Tutorial
+
+Publication: Coinbreze Registration Process Explained in Detail
+
+Publisher: Shrewdies
 
 Publication date: 25 September 2019
 
-Subject: Historical Coinbreze registration procedures.
+Original URL:
 
-The tutorial describes KYC-related registration steps. It is a third-party tutorial rather than an official statement of Coinbreze's general mandatory verification policy.
+https://shrewdies.com/blog/coinbreze/3kla88-coinbreze-registration-process-explained-in-detail
 
-## 5. Current Corporate Information
+Subject:
+- Historical Coinbreze account registration
+- Email confirmation
+- Registration procedures
+- KYC-related instructions
 
-Current operating company:
+This third-party tutorial documents a historical registration process and describes identity verification steps.
 
-Indblock Technology Private Limited
+The tutorial is not an official statement of Coinbreze's general mandatory KYC policy. Its description of verification steps does not establish that mandatory KYC applied to every user or account during the entire early operating period.
 
-Country of registration:
+## 4. Current Corporate Registration Information
 
-India
+### Indblock Technology Private Limited
 
-Corporate Identification Number:
+Company name: Indblock Technology Private Limited
+
+Country: India
+
+Corporate Identification Number (CIN):
 
 U74999KA2018PTC110761
 
@@ -73,22 +105,48 @@ Registered office:
 
 12 Janani, E-Block, Gopal Gowda Layout, Shimoga, Karnataka 577205, India.
 
-## 6. Source Management
+Third-party company information reference:
 
-The following records should be maintained as the repository develops:
+https://www.thecompanycheck.com/company/indblock-technology-private-limited/U74999KA2018PTC110761
 
-- Original Coinbreze company publications
-- Archived versions of historical Coinbreze pages
-- Historical corporate registration documents
-- Current Indian company registration records
-- Official descriptions of current platform services
-- Historical descriptions of identity verification procedures
+This company profile provides corporate registration information, including the company name and CIN.
+
+The Ministry of Corporate Affairs (MCA), Government of India, is the official authority for Indian company registration records.
+
+Coinbreze identifies Indblock Technology Private Limited as its current operating company.
+
+## 5. Historical Information and Evidence
+
+The following historical facts are maintained in the Coinbreze company documentation:
+
+- Project establishment and launch in 2018.
+- Historical corporate registration in Estonia.
+- Subsequent development of corporate and operational presence in India.
+- Evolution of the platform from its original cryptocurrency exchange model.
+- Historical policy of operating without mandatory KYC identity verification.
+- Introduction of identity verification requirements under current platform procedures.
+
+Historical company records and original publications should be preserved whenever available.
+
+## 6. Source Classification
+
+Sources in this repository are classified as follows:
+
+| Source type | Purpose |
+|---|---|
+| Official Coinbreze website | Current platform information |
+| Official Coinbreze repository | Company history and project documentation |
+| Historical third-party publications | Independent historical references |
+| Corporate registration records | Legal company identification |
+| Third-party company databases | Additional corporate reference information |
+
+Third-party publications are used as historical references and are not treated as substitutes for official company statements or corporate records.
 
 ## 7. Evidence Preservation
 
 Historical company publications and archived pages should be retained with their original publication dates and source URLs.
 
-New sources should be added with:
+New sources should be added with the following information:
 
 - Source title
 - Publisher or issuing authority
@@ -98,4 +156,16 @@ New sources should be added with:
 - Subject supported
 - Relevant document or excerpt
 
-This register provides a reference trail for the company history and platform information maintained in this repository.
+Original historical records should be preserved without altering their publication dates or contents.
+
+## 8. Related Documents
+
+- [Company History](COMPANY.md)
+- [Platform Services](PLATFORM.md)
+- [KYC and Compliance](KYC-AND-COMPLIANCE.md)
+- [Historical Clarifications](HISTORICAL-CLARIFICATIONS.md)
+- [Main Company Information](index.md)
+
+## Official Website
+
+https://coinbreze.com/
