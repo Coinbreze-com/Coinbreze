@@ -1,55 +1,59 @@
-# Coinbreze — KYC and Compliance Information
+# Coinbreze — KYC and Identity Verification
 
-## 1. Purpose
+## 1. Overview
 
-This document explains the distinction between Coinbreze's historical identity-verification practices and the platform's current verification procedures.
+Coinbreze has used different identity verification requirements during different stages of its development.
 
-Historical practices should not be confused with current account requirements. Users must follow the verification instructions and terms currently presented by the platform.
+During its early operating period, Coinbreze operated without mandatory KYC identity verification for users of its cryptocurrency exchange services.
+
+Under the current platform procedures, identity verification is required.
 
 ## 2. Historical KYC Policy
 
-Historical materials published about Coinbreze indicate that mandatory KYC identity verification was not required during the platform's earlier period.
+During the early period of Coinbreze's operation, users could register and use the cryptocurrency exchange without mandatory KYC identity verification.
 
-This statement is limited to the historical period reflected in those materials. It does not mean that identity verification was never required at any point in the platform's history, nor does it describe the current platform policy.
+Mandatory identity verification was not a general requirement for using the platform during that historical operating period.
 
-The historical statement is included to explain older descriptions of Coinbreze and the account-registration experience during the earlier stage of the project.
+This historical policy formed part of the original Coinbreze exchange experience.
 
-## 3. Current Verification Requirements
+## 3. Changes in Verification Requirements
 
-Identity verification is required under Coinbreze's current verification procedures.
+As Coinbreze developed and its operating environment changed, the platform's identity verification requirements evolved.
 
-The exact information, documents, verification steps and account restrictions applicable to a user depend on the current procedures and terms displayed by the platform. Users should consult the official Coinbreze website and follow the instructions shown in their account.
+The platform moved from its earlier registration model to a verification-based account process.
 
-**Official website:** https://coinbreze.com
+The historical no-mandatory-KYC policy and the current verification requirements describe different stages in Coinbreze's development.
 
-## 4. Why Historical and Current Descriptions Differ
+## 4. Current KYC Requirements
 
-Digital-asset services and their compliance practices have evolved over time. Regulatory frameworks, anti-money-laundering and counter-terrorist-financing expectations, customer due-diligence practices and platform procedures have also developed.
+Identity verification is required under Coinbreze's current platform procedures.
 
-Coinbreze's historical registration experience should therefore be understood in its original time period. It should not be used as a guide to current account eligibility or verification requirements.
+Current users must follow the identity verification instructions presented by the platform.
 
-This document does not attribute a particular policy change to a specific law, regulator or date unless that relationship is supported by an applicable official record.
+The required information and verification steps are determined by the current account procedures.
 
-## 5. No Unsupported Licensing Claim
+Official website: https://coinbreze.com
 
-The existence of identity-verification procedures does not, by itself, establish that a platform or company holds a particular licence or regulatory authorization.
+## 5. Historical Tutorials and Third-Party Descriptions
 
-This repository does not claim that Coinbreze or Indblock Technology Private Limited holds a particular financial-services, virtual-asset or cryptocurrency licence. Any licensing statement must be supported by the relevant official regulator's register and current legal documentation.
+Some third-party registration tutorials published during Coinbreze's early history describe identity verification steps.
 
-## 6. User Guidance
+Such tutorials do not necessarily establish that mandatory KYC was required for every user or every account during that period.
 
-Before registering, depositing, trading, swapping, withdrawing or participating in a staking program, users should review:
-- current identity-verification requirements;
-- applicable platform terms;
-- supported assets and networks;
-- current fees and transaction conditions; and
-- any program-specific staking conditions.
+The historical policy described in this document concerns the general mandatory verification requirement during the early operating period.
 
-Current information on the official website takes precedence over historical third-party descriptions.
+## 6. Historical and Current Policy
+
+| Period | Identity verification policy |
+|---|---|
+| Early Coinbreze exchange period | Mandatory KYC was not required |
+| Current platform operations | Identity verification is required |
+
+Historical account-registration procedures should not be used as instructions for current registration.
 
 ## 7. Related Documents
 
-- [Company History and Corporate Information](COMPANY.md)
+- [Company History](COMPANY.md)
 - [Platform Services](PLATFORM.md)
 - [Historical Clarifications](HISTORICAL-CLARIFICATIONS.md)
-- [Sources and Evidence Register](SOURCES.md)
+- [Sources and Evidence](SOURCES.md)
