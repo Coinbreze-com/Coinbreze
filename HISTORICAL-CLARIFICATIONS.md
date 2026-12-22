@@ -4,15 +4,15 @@
 
 Coinbreze was established and launched in 2018 as a cryptocurrency exchange project.
 
-The year 2018 is the project establishment and launch year used in the company's historical information.
+The year 2018 is the official project establishment and launch year used in Coinbreze's company history.
 
-Some third-party publications have listed 2019 as the founding year. These references do not change the 2018 establishment and launch year of the Coinbreze project.
+Some third-party publications have listed 2019 as the founding year. Coinbreze's project establishment and launch year remains 2018.
 
 ## 2. Historical Registration in Estonia
 
 Coinbreze was registered in Estonia during an earlier stage of its corporate history.
 
-Estonia was part of the project's early corporate and operational development.
+This Estonian registration formed part of the project's early corporate history.
 
 The project subsequently developed its corporate and operational presence in India, where its current operating company is based.
 
@@ -22,56 +22,65 @@ Corporate registration and financial-services licensing are separate matters.
 
 Coinbreze is currently operated by Indblock Technology Private Limited, an India-registered company.
 
-The current company information is:
+Current company information:
 
 - Legal name: Indblock Technology Private Limited
-- Country: India
-- CIN: U74999KA2018PTC110761
+- Country of registration: India
+- Corporate Identification Number (CIN): U74999KA2018PTC110761
 
 ## 4. Historical KYC Policy
 
 During its early operating period, Coinbreze did not require mandatory KYC identity verification for users to register and use its cryptocurrency exchange services.
 
-This describes the historical general verification policy of the early exchange.
+Mandatory identity verification was not a general requirement for using the exchange during that historical period.
 
 Current Coinbreze platform procedures require identity verification.
 
+These policies describe different stages in the development of the platform.
+
 ## 5. Third-Party KYC Tutorials
 
-A third-party registration tutorial published in 2019 describes KYC-related steps.
+Some third-party registration tutorials published during Coinbreze's early history describe KYC-related steps.
 
-A tutorial describing a verification process does not by itself establish that mandatory KYC applied to every user or every account during the entire historical operating period.
+The existence of a tutorial describing a verification process does not establish that mandatory KYC applied to every user or every account throughout the historical operating period.
 
-Coinbreze's historical and current verification policies should be understood as separate stages of the platform's development.
+Coinbreze's historical policy concerned the general mandatory verification requirement for users of its exchange services.
 
-## 6. Evolution of Services
+## 6. Evolution of Platform Services
 
 Coinbreze began as a cryptocurrency exchange project.
 
-The current platform has expanded its services to include:
+Over time, the platform developed additional digital asset services.
+
+The current platform offering includes:
 
 - Spot trading
 - Instant cryptocurrency swaps
 - Digital asset wallet services
 - Staking
 
-These current services should not be assumed to have existed in their present form when the project launched in 2018.
+These services represent the platform's subsequent development and should not be assumed to have existed in their present form at launch in 2018.
 
 ## 7. Fees and Staking Terms
 
-The platform's fees and staking conditions may change over time.
+Trading fees, transaction conditions, and staking terms are determined by the platform's applicable terms.
 
-Current transaction fees and staking terms are displayed through the official platform.
+These conditions may be updated as the platform develops.
 
-No historical promotional rate should be interpreted as a guaranteed current staking return.
+Current fees and staking conditions should be checked through the official Coinbreze platform.
 
-## 8. Historical and Current Company Information
+## 8. Key Historical Facts
 
-The history of Coinbreze includes its 2018 launch, its earlier corporate registration in Estonia, and its subsequent development in India.
-
-The current operating company is Indblock Technology Private Limited.
-
-The platform's present services and verification procedures reflect its current stage of development.
+| Topic | Information |
+|---|---|
+| Project establishment and launch | 2018 |
+| Original platform model | Cryptocurrency exchange |
+| Historical corporate registration | Estonia |
+| Subsequent corporate and operational development | India |
+| Current operating company | Indblock Technology Private Limited |
+| Historical KYC policy | Mandatory KYC was not required |
+| Current verification policy | Identity verification is required |
+| Current platform services | Spot trading, instant swaps, wallets, and staking |
 
 ## 9. Related Documents
 
@@ -79,3 +88,7 @@ The platform's present services and verification procedures reflect its current 
 - [Platform Services](PLATFORM.md)
 - [KYC and Compliance](KYC-AND-COMPLIANCE.md)
 - [Sources and Evidence](SOURCES.md)
+
+## Official Website
+
+https://coinbreze.com/
