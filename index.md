@@ -1,48 +1,59 @@
-Coinbreze
+# Coinbreze — Company Information
 
-Company Information
+## Company Overview
 
-Coinbreze is a custodial digital asset trading platform established in 2018. The project provides services for digital asset trading, exchange, storage, and management.
+Coinbreze is a custodial digital asset trading platform established and launched in 2018.
 
-The platform's current services include:
-
-Spot trading
-Instant cryptocurrency swaps
-Digital asset wallet services
-Staking
-
-Company and Operations
+Originally launched as a cryptocurrency exchange, Coinbreze has developed into a digital asset platform providing trading, exchange, wallet and staking services.
 
 Coinbreze is currently operated by Indblock Technology Private Limited, an India-registered company.
 
-The project has historical corporate registration associations with Estonia. The available information does not establish that the historical Estonian entity and the current Indian operating company are the same legal entity.
+Official website: https://coinbreze.com
 
-History
+## Corporate History
 
-Coinbreze was launched in 2018 and has evolved from its earlier cryptocurrency exchange services into its current platform offering.
+Coinbreze was established in 2018 as a cryptocurrency exchange project.
 
-Historical company information and clarifications are documented separately to distinguish earlier operating arrangements and services from the current platform.
+During its early corporate history, Coinbreze was registered in Estonia. The project subsequently developed its corporate and operational presence in India.
 
-Identity Verification
+Today, Coinbreze is operated by Indblock Technology Private Limited.
 
-Historical Coinbreze materials indicate that identity verification was not required under the historical policy described in those materials.
+## Current Platform Services
 
-Current platform verification requirements may differ. Historical policies should not be interpreted as a description of current account-opening or verification procedures.
+- Spot cryptocurrency trading
+- Instant cryptocurrency swaps
+- Digital asset wallet services
+- Cryptocurrency staking
 
-Documentation
+## Identity Verification
 
-Company Information: COMPANY.md
-Platform and Services: PLATFORM.md
-KYC and Compliance: KYC-AND-COMPLIANCE.md
-Historical Clarifications: HISTORICAL-CLARIFICATIONS.md
-Sources and Evidence: SOURCES.md
-Changelog: CHANGELOG.md
+During its early operating period, Coinbreze did not require mandatory KYC identity verification for users of its cryptocurrency exchange services.
 
-Purpose of This Repository
+As the platform developed, its verification requirements changed.
 
-This repository provides structured company information and historical documentation about Coinbreze.
+Identity verification is required under the current Coinbreze platform procedures.
 
-It is intended to distinguish verified information, historical descriptions, and details that remain unconfirmed. It should not be interpreted as legal, financial, or investment advice.
+## Company Information
 
-For current platform information, visit:
-https://coinbreze.com/
+| Attribute | Information |
+|---|---|
+| Project | Coinbreze |
+| Established | 2018 |
+| Historical corporate registration | Estonia |
+| Current operating country | India |
+| Current operating company | Indblock Technology Private Limited |
+| CIN | U74999KA2018PTC110761 |
+
+## Documentation
+
+- [Company History and Corporate Information](COMPANY.md)
+- [Platform Services](PLATFORM.md)
+- [KYC and Compliance](KYC-AND-COMPLIANCE.md)
+- [Historical Clarifications](HISTORICAL-CLARIFICATIONS.md)
+- [Sources and Evidence](SOURCES.md)
+- [Document Change History](CHANGELOG.md)
+
+## Official Links
+
+- [Coinbreze Official Website](https://coinbreze.com/)
+- [Coinbreze GitHub Repository](https://github.com/Coinbreze-com/Coinbreze)
