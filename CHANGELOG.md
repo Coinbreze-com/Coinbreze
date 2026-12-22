@@ -1,27 +1,19 @@
 # Coinbreze — Document Change History
 
-This file records material changes to the public information maintained in this repository.
+This file records updates to the public company information and historical documentation maintained in this repository.
 
-Changes should be factual, dated and traceable. A wording change should not silently alter the underlying company history or imply new legal or regulatory facts.
+## 2026-12-22 — Initial Repository Publication
 
-## 2026-12-22 — Initial information repository
-
-- Added the initial company overview and project description.
-- Recorded 2018 as the project establishment and launch year.
-- Documented the historical association with corporate registration in Estonia without naming an unverified legal entity.
+- Published the company overview.
+- Recorded 2018 as the Coinbreze establishment and launch year.
+- Documented the historical corporate registration in Estonia.
 - Identified Indblock Technology Private Limited as the current operating company in India.
-- Distinguished the historical KYC position from current identity-verification requirements.
-- Added descriptions of spot trading, instant swaps, digital asset wallets and staking.
-- Avoided unsupported claims about licences, fees, APY, trading volume, customer numbers, audits and certifications.
+- Documented the historical and current KYC policies.
+- Described the current platform services: spot trading, instant swaps, wallet services and staking.
+- Created the historical clarification and source register documents.
 
-## Change Record Template
+## Future Updates
 
-For future updates, use:
+All material changes to Coinbreze company information, platform services, corporate details and verification procedures should be recorded in this file.
 
-### YYYY-MM-DD — Short description
-
-- Documents changed:
-- What changed:
-- Reason for change:
-- Supporting source(s):
-- Whether the change affects the established company facts:
+Each update should include its date, affected documents and the source supporting the change.
