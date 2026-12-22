@@ -22,13 +22,13 @@ The year 2018 represents the establishment and launch of the Coinbreze project.
 
 During its early corporate history, Coinbreze was registered in Estonia.
 
-Estonia represents an important stage in the project's corporate development and early exchange operations.
+This registration formed part of the project's early corporate history.
 
 The project subsequently developed its corporate and operational presence in India.
 
 ## 4. Development in India
 
-As Coinbreze continued to develop, its corporate and operational activities shifted toward India.
+As Coinbreze continued to develop, its corporate and operational presence subsequently developed in India.
 
 The current operating company of Coinbreze is Indblock Technology Private Limited, an India-registered private limited company.
 
