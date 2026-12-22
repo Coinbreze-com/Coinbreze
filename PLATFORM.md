@@ -1,62 +1,74 @@
 # Coinbreze — Platform Services and Functionality
 
-## 1. Platform Description
+## 1. Platform Overview
 
-Coinbreze is a digital asset trading platform that evolved from its original cryptocurrency exchange services. The platform brings together services for trading, exchanging, storing and managing supported digital assets.
+Coinbreze is a custodial digital asset trading platform established in 2018.
 
-The current service categories described in this document are based on the Coinbreze platform information available for this repository. Availability, supported assets, networks, account eligibility and commercial terms may change. The official website and current platform terms take precedence for operational details.
+Originally launched as a cryptocurrency exchange, Coinbreze has evolved into a platform combining cryptocurrency trading, instant swaps, digital asset wallets and staking.
 
-**Official website:** https://coinbreze.com
+The platform provides services for trading, exchanging, storing and managing supported digital assets.
+
+Official website: https://coinbreze.com
 
 ## 2. Spot Trading
 
-Coinbreze provides spot cryptocurrency trading functionality for supported digital asset markets.
+Coinbreze provides spot cryptocurrency trading functionality.
 
-Spot trading enables users to buy and sell supported digital assets through the platform's spot markets. Specific trading pairs, order types, market availability and applicable fees should be checked on the live platform.
+Spot trading allows users to buy and sell supported digital assets through the platform's trading markets.
+
+Available trading pairs, order types and trading conditions are displayed on the platform.
 
 ## 3. Instant Cryptocurrency Swaps
 
-Coinbreze provides an instant swap service for exchanging one supported cryptocurrency for another through a swap interface.
+Coinbreze provides an instant cryptocurrency swap service.
 
-The assets available for swapping, quoted exchange rate, execution conditions and applicable charges may vary. Users should review the quote and applicable terms presented by the platform before confirming a swap.
+The swap functionality allows users to exchange one supported cryptocurrency for another through the platform.
+
+Available assets, exchange rates and transaction conditions are displayed when users initiate a swap.
 
 ## 4. Digital Asset Wallet Services
 
-Coinbreze provides digital asset wallet functionality for managing supported assets and related account transactions.
+Coinbreze provides custodial digital asset wallet services.
 
-Depending on the asset and network supported, wallet functionality may include:
-- viewing digital asset balances;
-- accessing deposit information;
-- initiating supported withdrawals; and
-- reviewing transaction records.
+Wallet functionality allows users to manage supported digital assets through their platform accounts.
 
-Supported assets, networks, confirmations, minimum amounts and withdrawal conditions must be checked on the platform before a transaction.
+Depending on the supported asset and network, wallet services include balance management, deposits, withdrawals and transaction history.
 
 ## 5. Staking
 
-Coinbreze provides staking services for supported digital assets under the terms displayed by the platform.
+Coinbreze provides staking services for supported digital assets.
 
-Availability, eligible assets, participation conditions, lock-up periods, reward calculations, rates and withdrawal conditions are subject to the specific program terms presented at the time of participation. This repository does not promise a particular annual percentage yield (APY), return or reward.
+Staking allows users to participate in supported digital asset staking programs through the platform.
 
-## 6. Integrated Platform Infrastructure
+Available assets, participation conditions, reward calculations and withdrawal terms are determined by the applicable staking program.
 
-The platform connects trading activity, asset management, transaction processing and internal ledger functionality.
+## 6. Platform Infrastructure
 
-This description refers to the platform's functional areas. It is not a claim that the infrastructure has undergone an independent audit, certification or security assessment.
+The Coinbreze platform integrates several functional areas:
 
-## 7. Fees and Commercial Terms
+- Cryptocurrency trading
+- Digital asset exchange
+- Wallet and asset management
+- Transaction processing
+- Internal ledger functionality
+- Staking services
 
-This repository does not state a definitive fee schedule or claim that trading, swaps or withdrawals are free of charge.
+These components support the platform's digital asset operations.
 
-Fees and other commercial terms may vary by service, account type, asset, network or applicable platform conditions. Users should consult the current fee information and terms displayed on the official Coinbreze website.
+## 7. Fees and Transaction Conditions
 
-## 8. Services Not Represented as Currently Available
+Trading fees, swap charges, withdrawal fees and other transaction conditions are determined by the applicable platform terms.
 
-A feature described in historical, promotional or roadmap material should not be assumed to be currently available. In particular, a card or payment feature described as “coming soon” is not represented in this document as a live service.
+Users should consult the current fee information displayed by Coinbreze.
+
+## 8. Platform Development
+
+Coinbreze has evolved from its original cryptocurrency exchange services into a broader digital asset platform.
+
+Its current service offering combines spot trading, instant swaps, custodial wallet functionality and staking.
 
 ## 9. Related Documents
 
-- [Company History and Corporate Information](COMPANY.md)
+- [Company History](COMPANY.md)
 - [KYC and Compliance](KYC-AND-COMPLIANCE.md)
 - [Historical Clarifications](HISTORICAL-CLARIFICATIONS.md)
-- [Sources and Evidence Register](SOURCES.md)
