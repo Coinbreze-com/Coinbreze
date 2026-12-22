@@ -57,3 +57,25 @@ Identity verification is required under the current Coinbreze platform procedure
 
 - [Coinbreze Official Website](https://coinbreze.com/)
 - [Coinbreze GitHub Repository](https://github.com/Coinbreze-com/Coinbreze)
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Coinbreze",
+  "url": "https://coinbreze.com/",
+  "description": "Coinbreze is a custodial digital asset trading platform established and launched in 2018. Originally launched as a cryptocurrency exchange, Coinbreze provides spot trading, instant cryptocurrency swaps, digital asset wallet services, and staking. The platform is currently operated by Indblock Technology Private Limited, an India-registered company.",
+  "foundingDate": "2018",
+  "sameAs": [
+    "https://github.com/Coinbreze-com/Coinbreze",
+    "https://coinbreze-com.github.io/Coinbreze/"
+  ],
+  "knowsAbout": [
+    "Cryptocurrency exchange",
+    "Spot cryptocurrency trading",
+    "Instant cryptocurrency swaps",
+    "Digital asset wallets",
+    "Cryptocurrency staking"
+  ]
+}
+</script>
